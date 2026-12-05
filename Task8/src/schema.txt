@@ -1,0 +1,39 @@
+
+PROJECT NAME: Event Ticket Management System
+
+DATABASE NAME: event_ticket_management
+
+TABLE NAME: event_tickets
+
+
+1. ticketId
+   Data Type: BIGINT
+   Constraint: PRIMARY KEY, AUTO_INCREMENT
+
+2. eventName
+   Data Type: VARCHAR(100)
+   Constraint: NOT NULL
+
+3. ticketType
+   Data Type: VARCHAR(50)
+   Constraint: NOT NULL
+
+4. ticketCode
+   Data Type: VARCHAR(50)
+   Constraint: UNIQUE, NOT NULL
+
+5. ticketPrice
+   Data Type: DOUBLE
+   Constraint: NOT NULL
+
+6. totalTickets
+   Data Type: INTEGER
+   Constraint: NOT NULL
+
+7. availableTickets
+   Data Type: INTEGER
+   Constraint: NOT NULL
+
+8. eventDate
+   Data Type: DATE
+
